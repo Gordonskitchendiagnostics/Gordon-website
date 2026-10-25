@@ -1,0 +1,10 @@
+# Cloudflare Pages permanent redirects for retired URLs.
+/home https://gordonsservice.com/ 301
+/home/ https://gordonsservice.com/ 301
+/home/index.html https://gordonsservice.com/ 301
+/privacy-policy https://gordonsservice.com/ 301
+/privacy-policy/ https://gordonsservice.com/ 301
+/privacy-policy/index.html https://gordonsservice.com/ 301
+/terms-and-conditions https://gordonsservice.com/ 301
+/terms-and-conditions/ https://gordonsservice.com/ 301
+/terms-and-conditions/index.html https://gordonsservice.com/ 301
